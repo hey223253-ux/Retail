@@ -1,0 +1,294 @@
+[
+  {
+    "sku": "TSHIRT-ACME-001",
+    "barcode": "850000000001",
+    "name": "Everyday Cotton Tee",
+    "brand": "ACME Basics",
+    "category": "Apparel",
+    "subcategory": "Tops",
+    "attributes": {
+      "color": "White",
+      "sizeRange": ["XS", "S", "M", "L", "XL"],
+      "material": "100% cotton",
+      "fit": "Regular"
+    },
+    "price": { "currency": "USD", "list": 24.0, "sale": 19.0 },
+    "heroImageUrl": "https://static.example.com/mock/products/TSHIRT-ACME-001/hero.jpg",
+    "galleryImageUrls": [
+      "https://static.example.com/mock/products/TSHIRT-ACME-001/1.jpg",
+      "https://static.example.com/mock/products/TSHIRT-ACME-001/2.jpg"
+    ],
+    "rating": { "average": 4.6, "count": 1180 },
+    "tags": ["core", "bestseller", "easy-care"]
+  },
+  {
+    "sku": "TSHIRT-ACME-002",
+    "barcode": "850000000002",
+    "name": "Everyday Cotton Tee",
+    "brand": "ACME Basics",
+    "category": "Apparel",
+    "subcategory": "Tops",
+    "attributes": {
+      "color": "Black",
+      "sizeRange": ["XS", "S", "M", "L", "XL"],
+      "material": "100% cotton",
+      "fit": "Regular"
+    },
+    "price": { "currency": "USD", "list": 24.0 },
+    "heroImageUrl": "https://static.example.com/mock/products/TSHIRT-ACME-002/hero.jpg",
+    "galleryImageUrls": [
+      "https://static.example.com/mock/products/TSHIRT-ACME-002/1.jpg",
+      "https://static.example.com/mock/products/TSHIRT-ACME-002/2.jpg"
+    ],
+    "rating": { "average": 4.5, "count": 970 },
+    "tags": ["core", "wardrobe"]
+  },
+  {
+    "sku": "HOODIE-ACME-101",
+    "barcode": "850000000101",
+    "name": "Fleece Hoodie",
+    "brand": "ACME Basics",
+    "category": "Apparel",
+    "subcategory": "Outerwear",
+    "attributes": {
+      "color": "Heather Gray",
+      "sizeRange": ["S", "M", "L", "XL"],
+      "material": "Cotton/poly fleece",
+      "fit": "Relaxed"
+    },
+    "price": { "currency": "USD", "list": 58.0, "sale": 49.0 },
+    "heroImageUrl": "https://static.example.com/mock/products/HOODIE-ACME-101/hero.jpg",
+    "galleryImageUrls": [
+      "https://static.example.com/mock/products/HOODIE-ACME-101/1.jpg"
+    ],
+    "rating": { "average": 4.7, "count": 640 },
+    "tags": ["warm", "street"]
+  },
+  {
+    "sku": "DENIM-ORBIT-201",
+    "barcode": "850000000201",
+    "name": "Slim Stretch Jeans",
+    "brand": "Orbit Denim",
+    "category": "Apparel",
+    "subcategory": "Bottoms",
+    "attributes": {
+      "color": "Indigo",
+      "waistInches": [28, 30, 32, 34, 36],
+      "inseamInches": [30, 32],
+      "material": "98% cotton, 2% elastane",
+      "fit": "Slim"
+    },
+    "price": { "currency": "USD", "list": 98.0 },
+    "heroImageUrl": "https://static.example.com/mock/products/DENIM-ORBIT-201/hero.jpg",
+    "galleryImageUrls": [
+      "https://static.example.com/mock/products/DENIM-ORBIT-201/1.jpg",
+      "https://static.example.com/mock/products/DENIM-ORBIT-201/2.jpg"
+    ],
+    "rating": { "average": 4.4, "count": 420 },
+    "tags": ["denim", "stretch"]
+  },
+  {
+    "sku": "SNEAKER-NOVA-301",
+    "barcode": "850000000301",
+    "name": "Nova Runner",
+    "brand": "Nova",
+    "category": "Footwear",
+    "subcategory": "Sneakers",
+    "attributes": {
+      "color": "Cloud",
+      "sizeRange": ["7", "8", "9", "10", "11", "12"],
+      "material": "Mesh upper",
+      "gender": "unisex"
+    },
+    "price": { "currency": "USD", "list": 120.0, "sale": 99.0 },
+    "heroImageUrl": "https://static.example.com/mock/products/SNEAKER-NOVA-301/hero.jpg",
+    "galleryImageUrls": [
+      "https://static.example.com/mock/products/SNEAKER-NOVA-301/1.jpg"
+    ],
+    "rating": { "average": 4.3, "count": 250 },
+    "tags": ["running", "lightweight"]
+  },
+  {
+    "sku": "BOOT-EMBER-401",
+    "barcode": "850000000401",
+    "name": "Ember Chelsea Boot",
+    "brand": "Ember",
+    "category": "Footwear",
+    "subcategory": "Boots",
+    "attributes": {
+      "color": "Cognac",
+      "sizeRange": ["7", "8", "9", "10", "11"],
+      "material": "Full-grain leather",
+      "gender": "mens"
+    },
+    "price": { "currency": "USD", "list": 189.0 },
+    "heroImageUrl": "https://static.example.com/mock/products/BOOT-EMBER-401/hero.jpg",
+    "galleryImageUrls": [
+      "https://static.example.com/mock/products/BOOT-EMBER-401/1.jpg",
+      "https://static.example.com/mock/products/BOOT-EMBER-401/2.jpg"
+    ],
+    "rating": { "average": 4.8, "count": 180 },
+    "tags": ["leather", "formal-casual"]
+  },
+  {
+    "sku": "BAG-AURORA-501",
+    "barcode": "850000000501",
+    "name": "Aurora Crossbody Bag",
+    "brand": "Aurora",
+    "category": "Accessories",
+    "subcategory": "Bags",
+    "attributes": {
+      "color": "Sage",
+      "material": "Vegan leather",
+      "strap": "Adjustable",
+      "pockets": 3
+    },
+    "price": { "currency": "USD", "list": 74.0 },
+    "heroImageUrl": "https://static.example.com/mock/products/BAG-AURORA-501/hero.jpg",
+    "galleryImageUrls": [
+      "https://static.example.com/mock/products/BAG-AURORA-501/1.jpg"
+    ],
+    "rating": { "average": 4.2, "count": 95 },
+    "tags": ["travel", "everyday"]
+  },
+  {
+    "sku": "WATCH-HELIO-601",
+    "barcode": "850000000601",
+    "name": "Helio Minimal Watch",
+    "brand": "Helio",
+    "category": "Accessories",
+    "subcategory": "Watches",
+    "attributes": {
+      "color": "Black/Steel",
+      "caseSizeMm": 40,
+      "waterResistanceM": 50,
+      "movement": "Quartz"
+    },
+    "price": { "currency": "USD", "list": 149.0, "sale": 129.0 },
+    "heroImageUrl": "https://static.example.com/mock/products/WATCH-HELIO-601/hero.jpg",
+    "galleryImageUrls": [
+      "https://static.example.com/mock/products/WATCH-HELIO-601/1.jpg",
+      "https://static.example.com/mock/products/WATCH-HELIO-601/2.jpg"
+    ],
+    "rating": { "average": 4.1, "count": 210 },
+    "tags": ["gift", "minimal"]
+  },
+  {
+    "sku": "SKIN-GLOW-701",
+    "barcode": "850000000701",
+    "name": "Glow Vitamin C Serum",
+    "brand": "GlowLab",
+    "category": "Beauty",
+    "subcategory": "Skincare",
+    "attributes": {
+      "sizeMl": 30,
+      "keyIngredients": ["Vitamin C", "Hyaluronic Acid"],
+      "skinType": ["normal", "combination", "oily"],
+      "fragranceFree": true
+    },
+    "price": { "currency": "USD", "list": 38.0 },
+    "heroImageUrl": "https://static.example.com/mock/products/SKIN-GLOW-701/hero.jpg",
+    "galleryImageUrls": [
+      "https://static.example.com/mock/products/SKIN-GLOW-701/1.jpg"
+    ],
+    "rating": { "average": 4.5, "count": 520 },
+    "tags": ["skincare", "brightening"]
+  },
+  {
+    "sku": "HOME-AROMA-801",
+    "barcode": "850000000801",
+    "name": "Aroma Soy Candle",
+    "brand": "HomeKind",
+    "category": "Home",
+    "subcategory": "Fragrance",
+    "attributes": {
+      "scent": "Cedar + Citrus",
+      "burnTimeHours": 45,
+      "wax": "Soy",
+      "vessel": "Glass"
+    },
+    "price": { "currency": "USD", "list": 28.0 },
+    "heroImageUrl": "https://static.example.com/mock/products/HOME-AROMA-801/hero.jpg",
+    "galleryImageUrls": [
+      "https://static.example.com/mock/products/HOME-AROMA-801/1.jpg",
+      "https://static.example.com/mock/products/HOME-AROMA-801/2.jpg"
+    ],
+    "rating": { "average": 4.7, "count": 860 },
+    "tags": ["home", "gift"]
+  },
+  {
+    "sku": "HOME-MUG-802",
+    "barcode": "850000000802",
+    "name": "Stoneware Mug Set (2-pack)",
+    "brand": "HomeKind",
+    "category": "Home",
+    "subcategory": "Kitchen",
+    "attributes": {
+      "color": "Speckled Cream",
+      "capacityOz": 12,
+      "dishwasherSafe": true
+    },
+    "price": { "currency": "USD", "list": 32.0, "sale": 26.0 },
+    "heroImageUrl": "https://static.example.com/mock/products/HOME-MUG-802/hero.jpg",
+    "galleryImageUrls": [
+      "https://static.example.com/mock/products/HOME-MUG-802/1.jpg"
+    ],
+    "rating": { "average": 4.4, "count": 310 },
+    "tags": ["kitchen", "bundle"]
+  },
+  {
+    "sku": "ACCESS-CABLE-901",
+    "barcode": "850000000901",
+    "name": "USB-C Fast Charge Cable (2m)",
+    "brand": "Circuit",
+    "category": "Accessories",
+    "subcategory": "Tech",
+    "attributes": {
+      "color": "Graphite",
+      "lengthM": 2,
+      "connector": "USB-C",
+      "wattSupport": 100
+    },
+    "price": { "currency": "USD", "list": 18.0 },
+    "heroImageUrl": "https://static.example.com/mock/products/ACCESS-CABLE-901/hero.jpg",
+    "galleryImageUrls": [
+      "https://static.example.com/mock/products/ACCESS-CABLE-901/1.jpg"
+    ],
+    "rating": { "average": 4.0, "count": 150 },
+    "tags": ["tech", "accessory"]
+  },
+  {
+    "sku": "GIFT-CARD-25",
+    "barcode": "850000009925",
+    "name": "Digital Gift Card $25",
+    "brand": "Synthetic Commerce",
+    "category": "Gift Cards",
+    "subcategory": "Digital",
+    "attributes": {
+      "value": 25,
+      "delivery": "email"
+    },
+    "price": { "currency": "USD", "list": 25.0 },
+    "heroImageUrl": "https://static.example.com/mock/products/GIFT-CARD-25/hero.jpg",
+    "galleryImageUrls": [],
+    "rating": { "average": 4.9, "count": 40 },
+    "tags": ["gift"]
+  },
+  {
+    "sku": "GIFT-CARD-100",
+    "barcode": "850000009910",
+    "name": "Digital Gift Card $100",
+    "brand": "Synthetic Commerce",
+    "category": "Gift Cards",
+    "subcategory": "Digital",
+    "attributes": {
+      "value": 100,
+      "delivery": "email"
+    },
+    "price": { "currency": "USD", "list": 100.0 },
+    "heroImageUrl": "https://static.example.com/mock/products/GIFT-CARD-100/hero.jpg",
+    "galleryImageUrls": [],
+    "rating": { "average": 4.9, "count": 55 },
+    "tags": ["gift"]
+  }
+]

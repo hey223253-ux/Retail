@@ -1,0 +1,98 @@
+[
+  {
+    "slotId": "SHIP-2025-12-15-AM",
+    "method": "ship_to_home",
+    "locationId": "DC_ONLINE_01",
+    "start": "2025-12-15T14:00:00Z",
+    "end": "2025-12-15T18:00:00Z",
+    "capacity": 120
+  },
+  {
+    "slotId": "SHIP-2025-12-15-PM",
+    "method": "ship_to_home",
+    "locationId": "DC_ONLINE_01",
+    "start": "2025-12-15T18:00:00Z",
+    "end": "2025-12-15T22:00:00Z",
+    "capacity": 120
+  },
+  {
+    "slotId": "SHIP-2025-12-16-AM",
+    "method": "ship_to_home",
+    "locationId": "DC_ONLINE_01",
+    "start": "2025-12-16T14:00:00Z",
+    "end": "2025-12-16T18:00:00Z",
+    "capacity": 110
+  },
+  {
+    "slotId": "PICKUP-NYC-2025-12-15-10",
+    "method": "click_and_collect",
+    "locationId": "STORE_NYC_001",
+    "start": "2025-12-15T15:00:00Z",
+    "end": "2025-12-15T16:00:00Z",
+    "capacity": 12
+  },
+  {
+    "slotId": "PICKUP-NYC-2025-12-15-16",
+    "method": "click_and_collect",
+    "locationId": "STORE_NYC_001",
+    "start": "2025-12-15T21:00:00Z",
+    "end": "2025-12-15T22:00:00Z",
+    "capacity": 12
+  },
+  {
+    "slotId": "PICKUP-SF-2025-12-15-10",
+    "method": "click_and_collect",
+    "locationId": "STORE_SF_002",
+    "start": "2025-12-15T18:00:00Z",
+    "end": "2025-12-15T19:00:00Z",
+    "capacity": 10
+  },
+  {
+    "slotId": "PICKUP-SF-2025-12-15-16",
+    "method": "click_and_collect",
+    "locationId": "STORE_SF_002",
+    "start": "2025-12-16T00:00:00Z",
+    "end": "2025-12-16T01:00:00Z",
+    "capacity": 10
+  },
+  {
+    "slotId": "PICKUP-ATX-2025-12-15-10",
+    "method": "click_and_collect",
+    "locationId": "STORE_ATX_003",
+    "start": "2025-12-15T16:00:00Z",
+    "end": "2025-12-15T17:00:00Z",
+    "capacity": 8
+  },
+  {
+    "slotId": "PICKUP-ATX-2025-12-15-16",
+    "method": "click_and_collect",
+    "locationId": "STORE_ATX_003",
+    "start": "2025-12-15T22:00:00Z",
+    "end": "2025-12-15T23:00:00Z",
+    "capacity": 8
+  },
+  {
+    "slotId": "PICKUP-NYC-2025-12-16-10",
+    "method": "click_and_collect",
+    "locationId": "STORE_NYC_001",
+    "start": "2025-12-16T15:00:00Z",
+    "end": "2025-12-16T16:00:00Z",
+    "capacity": 12
+  },
+  {
+    "slotId": "PICKUP-SF-2025-12-16-10",
+    "method": "click_and_collect",
+    "locationId": "STORE_SF_002",
+    "start": "2025-12-16T18:00:00Z",
+    "end": "2025-12-16T19:00:00Z",
+    "capacity": 10
+  },
+  {
+    "slotId": "PICKUP-ATX-2025-12-16-10",
+    "method": "click_and_collect",
+    "locationId": "STORE_ATX_003",
+    "start": "2025-12-16T16:00:00Z",
+    "end": "2025-12-16T17:00:00Z",
+    "capacity": 8
+  }
+]
