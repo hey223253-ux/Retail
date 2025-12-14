@@ -1,0 +1,51 @@
+{
+  "currency": "USD",
+  "tiers": [
+    { "tier": "Bronze", "tierDiscountPercent": 0, "pointsEarnRate": 1.0 },
+    { "tier": "Silver", "tierDiscountPercent": 5, "pointsEarnRate": 1.25 },
+    { "tier": "Gold", "tierDiscountPercent": 10, "pointsEarnRate": 1.5 },
+    { "tier": "Platinum", "tierDiscountPercent": 15, "pointsEarnRate": 2.0 }
+  ],
+  "points": {
+    "valuePerPoint": 0.01,
+    "maxRedemptionPercentOfSubtotal": 20
+  },
+  "coupons": [
+    {
+      "code": "WELCOME10",
+      "type": "percent",
+      "value": 10,
+      "minSpend": 30,
+      "stackable": false,
+      "eligibleCategories": ["Apparel", "Footwear", "Accessories"],
+      "expiresAt": "2026-12-31T23:59:59Z"
+    },
+    {
+      "code": "HOME15",
+      "type": "percent",
+      "value": 15,
+      "minSpend": 50,
+      "stackable": true,
+      "eligibleCategories": ["Home"],
+      "expiresAt": "2026-12-31T23:59:59Z"
+    },
+    {
+      "code": "FREESHIP",
+      "type": "shipping",
+      "value": 0,
+      "minSpend": 60,
+      "stackable": true,
+      "eligibleCategories": ["Apparel", "Footwear", "Accessories", "Beauty", "Home"],
+      "expiresAt": "2026-12-31T23:59:59Z"
+    },
+    {
+      "code": "TAKE5",
+      "type": "amount",
+      "value": 5,
+      "minSpend": 25,
+      "stackable": true,
+      "eligibleCategories": ["Apparel", "Footwear", "Accessories", "Beauty", "Home"],
+      "expiresAt": "2026-12-31T23:59:59Z"
+    }
+  ]
+}

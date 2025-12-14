@@ -1,0 +1,22 @@
+# dependencies
+node_modules
+
+# Next.js
+.next
+out
+
+# production
+build
+dist
+
+# misc
+.DS_Store
+*.log
+
+# env
+.env
+.env.*
+
+# testing
+coverage
+.vitest

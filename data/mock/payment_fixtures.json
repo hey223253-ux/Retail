@@ -1,0 +1,60 @@
+{
+  "testCards": [
+    {
+      "label": "Visa - Success",
+      "type": "card",
+      "cardNumber": "4111111111111111",
+      "expMonth": 12,
+      "expYear": 2029,
+      "cvc": "123",
+      "network": "visa"
+    },
+    {
+      "label": "Mastercard - Insufficient Funds (Decline)",
+      "type": "card",
+      "cardNumber": "5555555555550002",
+      "expMonth": 11,
+      "expYear": 2029,
+      "cvc": "123",
+      "network": "mastercard",
+      "expectedFailureCode": "insufficient_funds"
+    },
+    {
+      "label": "Visa - Do Not Honor (Decline)",
+      "type": "card",
+      "cardNumber": "4111111111110003",
+      "expMonth": 10,
+      "expYear": 2029,
+      "cvc": "123",
+      "network": "visa",
+      "expectedFailureCode": "do_not_honor"
+    }
+  ],
+  "giftCards": [
+    {
+      "giftCardNumber": "GC-000111222333",
+      "pin": "1111",
+      "currency": "USD",
+      "balance": 75
+    },
+    {
+      "giftCardNumber": "GC-999888777666",
+      "pin": "2222",
+      "currency": "USD",
+      "balance": 10
+    }
+  ],
+  "upi": [
+    {
+      "label": "UPI - Success",
+      "type": "upi",
+      "vpa": "demo.user@upi"
+    },
+    {
+      "label": "UPI - Timeout (Retryable)",
+      "type": "upi",
+      "vpa": "timeout.user@upi",
+      "expectedFailureCode": "upi_timeout"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "DC_ONLINE_01",
+    "type": "dc",
+    "name": "Online Distribution Center (East)",
+    "timezone": "America/New_York",
+    "address": {
+      "line1": "500 Logistics Pkwy",
+      "city": "Allentown",
+      "state": "PA",
+      "postalCode": "18109",
+      "country": "US"
+    },
+    "geo": { "lat": 40.602, "lng": -75.49 }
+  },
+  {
+    "id": "STORE_NYC_001",
+    "type": "store",
+    "name": "SoHo Flagship",
+    "timezone": "America/New_York",
+    "address": {
+      "line1": "120 Prince St",
+      "city": "New York",
+      "state": "NY",
+      "postalCode": "10012",
+      "country": "US"
+    },
+    "geo": { "lat": 40.724, "lng": -73.998 }
+  },
+  {
+    "id": "STORE_SF_002",
+    "type": "store",
+    "name": "Mission District",
+    "timezone": "America/Los_Angeles",
+    "address": {
+      "line1": "2400 Mission St",
+      "city": "San Francisco",
+      "state": "CA",
+      "postalCode": "94110",
+      "country": "US"
+    },
+    "geo": { "lat": 37.758, "lng": -122.419 }
+  },
+  {
+    "id": "STORE_ATX_003",
+    "type": "store",
+    "name": "Downtown Austin",
+    "timezone": "America/Chicago",
+    "address": {
+      "line1": "300 Congress Ave",
+      "city": "Austin",
+      "state": "TX",
+      "postalCode": "78701",
+      "country": "US"
+    },
+    "geo": { "lat": 30.265, "lng": -97.742 }
+  }
+]

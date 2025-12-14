@@ -1,0 +1,414 @@
+[
+  {
+    "id": "CUST_1001",
+    "firstName": "Maya",
+    "lastName": "Patel",
+    "email": "maya.patel@example.com",
+    "phone": "+1-212-555-0141",
+    "demographics": {
+      "ageRange": "25-34",
+      "gender": "female",
+      "locale": "en-US",
+      "city": "New York",
+      "state": "NY",
+      "country": "US"
+    },
+    "loyalty": {
+      "tier": "Gold",
+      "pointsBalance": 12640,
+      "memberSince": "2021-06-08"
+    },
+    "preferences": {
+      "preferredChannels": ["email", "push"],
+      "preferredCategories": ["Apparel", "Accessories", "Beauty"],
+      "preferredStoreId": "STORE_NYC_001"
+    },
+    "purchaseHistory": [
+      {
+        "orderId": "ORD-NYC-90001",
+        "placedAt": "2025-10-04T18:22:00Z",
+        "channel": "mobile_app",
+        "fulfillment": { "method": "ship_to_home" },
+        "items": [
+          { "sku": "SKIN-GLOW-701", "qty": 1, "unitPrice": 38.0 },
+          { "sku": "BAG-AURORA-501", "qty": 1, "unitPrice": 74.0 }
+        ],
+        "totals": { "subtotal": 112.0, "discount": 11.2, "tax": 8.94, "shipping": 0.0, "grandTotal": 109.74 },
+        "payments": [{ "type": "card", "last4": "1111" }]
+      },
+      {
+        "orderId": "ORD-NYC-90022",
+        "placedAt": "2025-11-18T16:05:00Z",
+        "channel": "web",
+        "fulfillment": { "method": "click_and_collect", "locationId": "STORE_NYC_001" },
+        "items": [
+          { "sku": "TSHIRT-ACME-001", "qty": 2, "unitPrice": 19.0 },
+          { "sku": "HOME-MUG-802", "qty": 1, "unitPrice": 26.0 }
+        ],
+        "totals": { "subtotal": 64.0, "discount": 6.4, "tax": 4.6, "shipping": 0.0, "grandTotal": 62.2 },
+        "payments": [{ "type": "upi", "vpa": "demo.user@upi" }]
+      }
+    ]
+  },
+  {
+    "id": "CUST_1002",
+    "firstName": "Ethan",
+    "lastName": "Brooks",
+    "email": "ethan.brooks@example.com",
+    "phone": "+1-415-555-0177",
+    "demographics": {
+      "ageRange": "35-44",
+      "gender": "male",
+      "locale": "en-US",
+      "city": "San Francisco",
+      "state": "CA",
+      "country": "US"
+    },
+    "loyalty": {
+      "tier": "Silver",
+      "pointsBalance": 3480,
+      "memberSince": "2023-02-19"
+    },
+    "preferences": {
+      "preferredChannels": ["sms", "email"],
+      "preferredCategories": ["Footwear", "Accessories"],
+      "preferredStoreId": "STORE_SF_002"
+    },
+    "purchaseHistory": [
+      {
+        "orderId": "ORD-SF-81011",
+        "placedAt": "2025-09-12T20:41:00Z",
+        "channel": "web",
+        "fulfillment": { "method": "ship_to_home" },
+        "items": [
+          { "sku": "SNEAKER-NOVA-301", "qty": 1, "unitPrice": 99.0 },
+          { "sku": "ACCESS-CABLE-901", "qty": 1, "unitPrice": 18.0 }
+        ],
+        "totals": { "subtotal": 117.0, "discount": 5.85, "tax": 9.37, "shipping": 0.0, "grandTotal": 120.52 },
+        "payments": [{ "type": "card", "last4": "1111" }]
+      },
+      {
+        "orderId": "ORD-SF-81092",
+        "placedAt": "2025-11-02T23:15:00Z",
+        "channel": "mobile_app",
+        "fulfillment": { "method": "click_and_collect", "locationId": "STORE_SF_002" },
+        "items": [
+          { "sku": "WATCH-HELIO-601", "qty": 1, "unitPrice": 129.0 }
+        ],
+        "totals": { "subtotal": 129.0, "discount": 6.45, "tax": 10.09, "shipping": 0.0, "grandTotal": 132.64 },
+        "payments": [{ "type": "gift_card", "giftCardNumber": "GC-000111222333" }]
+      }
+    ]
+  },
+  {
+    "id": "CUST_1003",
+    "firstName": "Sophia",
+    "lastName": "Nguyen",
+    "email": "sophia.nguyen@example.com",
+    "phone": "+1-512-555-0109",
+    "demographics": {
+      "ageRange": "18-24",
+      "gender": "female",
+      "locale": "en-US",
+      "city": "Austin",
+      "state": "TX",
+      "country": "US"
+    },
+    "loyalty": {
+      "tier": "Bronze",
+      "pointsBalance": 620,
+      "memberSince": "2024-07-01"
+    },
+    "preferences": {
+      "preferredChannels": ["push", "whatsapp"],
+      "preferredCategories": ["Apparel", "Home"],
+      "preferredStoreId": "STORE_ATX_003"
+    },
+    "purchaseHistory": [
+      {
+        "orderId": "ORD-ATX-70007",
+        "placedAt": "2025-10-22T19:10:00Z",
+        "channel": "web",
+        "fulfillment": { "method": "ship_to_home" },
+        "items": [
+          { "sku": "HOME-AROMA-801", "qty": 2, "unitPrice": 28.0 }
+        ],
+        "totals": { "subtotal": 56.0, "discount": 8.4, "tax": 3.74, "shipping": 5.99, "grandTotal": 57.33 },
+        "payments": [{ "type": "card", "last4": "1111" }]
+      }
+    ]
+  },
+  {
+    "id": "CUST_1004",
+    "firstName": "Noah",
+    "lastName": "Kim",
+    "email": "noah.kim@example.com",
+    "phone": "+1-206-555-0198",
+    "demographics": {
+      "ageRange": "25-34",
+      "gender": "male",
+      "locale": "en-US",
+      "city": "Seattle",
+      "state": "WA",
+      "country": "US"
+    },
+    "loyalty": {
+      "tier": "Platinum",
+      "pointsBalance": 28450,
+      "memberSince": "2019-03-12"
+    },
+    "preferences": {
+      "preferredChannels": ["email", "sms"],
+      "preferredCategories": ["Footwear", "Apparel"],
+      "preferredStoreId": "STORE_SF_002"
+    },
+    "purchaseHistory": [
+      {
+        "orderId": "ORD-SEA-50011",
+        "placedAt": "2025-08-30T17:01:00Z",
+        "channel": "web",
+        "fulfillment": { "method": "ship_to_home" },
+        "items": [
+          { "sku": "BOOT-EMBER-401", "qty": 1, "unitPrice": 189.0 },
+          { "sku": "HOODIE-ACME-101", "qty": 1, "unitPrice": 49.0 }
+        ],
+        "totals": { "subtotal": 238.0, "discount": 35.7, "tax": 15.24, "shipping": 0.0, "grandTotal": 217.54 },
+        "payments": [{ "type": "card", "last4": "1111" }]
+      }
+    ]
+  },
+  {
+    "id": "CUST_1005",
+    "firstName": "Ava",
+    "lastName": "Rivera",
+    "email": "ava.rivera@example.com",
+    "phone": "+1-305-555-0123",
+    "demographics": {
+      "ageRange": "45-54",
+      "gender": "female",
+      "locale": "en-US",
+      "city": "Miami",
+      "state": "FL",
+      "country": "US"
+    },
+    "loyalty": {
+      "tier": "Gold",
+      "pointsBalance": 9100,
+      "memberSince": "2020-11-23"
+    },
+    "preferences": {
+      "preferredChannels": ["email"],
+      "preferredCategories": ["Home", "Beauty"],
+      "preferredStoreId": "STORE_NYC_001"
+    },
+    "purchaseHistory": [
+      {
+        "orderId": "ORD-MIA-33001",
+        "placedAt": "2025-11-28T13:42:00Z",
+        "channel": "web",
+        "fulfillment": { "method": "ship_to_home" },
+        "items": [
+          { "sku": "HOME-MUG-802", "qty": 2, "unitPrice": 26.0 },
+          { "sku": "SKIN-GLOW-701", "qty": 1, "unitPrice": 38.0 }
+        ],
+        "totals": { "subtotal": 90.0, "discount": 13.5, "tax": 6.12, "shipping": 0.0, "grandTotal": 82.62 },
+        "payments": [{ "type": "gift_card", "giftCardNumber": "GC-000111222333" }]
+      }
+    ]
+  },
+  {
+    "id": "CUST_1006",
+    "firstName": "Liam",
+    "lastName": "O'Connor",
+    "email": "liam.oconnor@example.com",
+    "phone": "+1-617-555-0158",
+    "demographics": {
+      "ageRange": "35-44",
+      "gender": "male",
+      "locale": "en-US",
+      "city": "Boston",
+      "state": "MA",
+      "country": "US"
+    },
+    "loyalty": {
+      "tier": "Silver",
+      "pointsBalance": 5020,
+      "memberSince": "2022-05-04"
+    },
+    "preferences": {
+      "preferredChannels": ["sms"],
+      "preferredCategories": ["Apparel", "Accessories"],
+      "preferredStoreId": "STORE_NYC_001"
+    },
+    "purchaseHistory": [
+      {
+        "orderId": "ORD-BOS-61121",
+        "placedAt": "2025-10-15T21:30:00Z",
+        "channel": "mobile_app",
+        "fulfillment": { "method": "ship_to_home" },
+        "items": [
+          { "sku": "DENIM-ORBIT-201", "qty": 1, "unitPrice": 98.0 },
+          { "sku": "TSHIRT-ACME-002", "qty": 1, "unitPrice": 24.0 }
+        ],
+        "totals": { "subtotal": 122.0, "discount": 6.1, "tax": 8.68, "shipping": 0.0, "grandTotal": 124.58 },
+        "payments": [{ "type": "card", "last4": "1111" }]
+      }
+    ]
+  },
+  {
+    "id": "CUST_1007",
+    "firstName": "Isabella",
+    "lastName": "Chen",
+    "email": "isabella.chen@example.com",
+    "phone": "+1-312-555-0111",
+    "demographics": {
+      "ageRange": "25-34",
+      "gender": "female",
+      "locale": "en-US",
+      "city": "Chicago",
+      "state": "IL",
+      "country": "US"
+    },
+    "loyalty": {
+      "tier": "Bronze",
+      "pointsBalance": 940,
+      "memberSince": "2024-01-18"
+    },
+    "preferences": {
+      "preferredChannels": ["email", "whatsapp"],
+      "preferredCategories": ["Home", "Accessories"],
+      "preferredStoreId": "STORE_ATX_003"
+    },
+    "purchaseHistory": [
+      {
+        "orderId": "ORD-CHI-22019",
+        "placedAt": "2025-09-03T15:12:00Z",
+        "channel": "web",
+        "fulfillment": { "method": "ship_to_home" },
+        "items": [
+          { "sku": "HOME-AROMA-801", "qty": 1, "unitPrice": 28.0 },
+          { "sku": "ACCESS-CABLE-901", "qty": 2, "unitPrice": 18.0 }
+        ],
+        "totals": { "subtotal": 64.0, "discount": 5.0, "tax": 4.08, "shipping": 5.99, "grandTotal": 69.07 },
+        "payments": [{ "type": "upi", "vpa": "demo.user@upi" }]
+      }
+    ]
+  },
+  {
+    "id": "CUST_1008",
+    "firstName": "Amir",
+    "lastName": "Hassan",
+    "email": "amir.hassan@example.com",
+    "phone": "+1-303-555-0193",
+    "demographics": {
+      "ageRange": "55-64",
+      "gender": "male",
+      "locale": "en-US",
+      "city": "Denver",
+      "state": "CO",
+      "country": "US"
+    },
+    "loyalty": {
+      "tier": "Gold",
+      "pointsBalance": 7450,
+      "memberSince": "2021-09-09"
+    },
+    "preferences": {
+      "preferredChannels": ["email"],
+      "preferredCategories": ["Home"],
+      "preferredStoreId": "STORE_SF_002"
+    },
+    "purchaseHistory": [
+      {
+        "orderId": "ORD-DEN-10440",
+        "placedAt": "2025-11-09T18:50:00Z",
+        "channel": "web",
+        "fulfillment": { "method": "ship_to_home" },
+        "items": [
+          { "sku": "HOME-MUG-802", "qty": 1, "unitPrice": 26.0 },
+          { "sku": "HOME-AROMA-801", "qty": 1, "unitPrice": 28.0 }
+        ],
+        "totals": { "subtotal": 54.0, "discount": 8.1, "tax": 3.12, "shipping": 5.99, "grandTotal": 55.01 },
+        "payments": [{ "type": "card", "last4": "1111" }]
+      }
+    ]
+  },
+  {
+    "id": "CUST_1009",
+    "firstName": "Olivia",
+    "lastName": "Johnson",
+    "email": "olivia.johnson@example.com",
+    "phone": "+1-702-555-0100",
+    "demographics": {
+      "ageRange": "35-44",
+      "gender": "female",
+      "locale": "en-US",
+      "city": "Las Vegas",
+      "state": "NV",
+      "country": "US"
+    },
+    "loyalty": {
+      "tier": "Silver",
+      "pointsBalance": 4100,
+      "memberSince": "2022-08-14"
+    },
+    "preferences": {
+      "preferredChannels": ["sms", "push"],
+      "preferredCategories": ["Apparel", "Footwear"],
+      "preferredStoreId": "STORE_ATX_003"
+    },
+    "purchaseHistory": [
+      {
+        "orderId": "ORD-LV-20001",
+        "placedAt": "2025-10-28T02:05:00Z",
+        "channel": "mobile_app",
+        "fulfillment": { "method": "click_and_collect", "locationId": "STORE_ATX_003" },
+        "items": [
+          { "sku": "SNEAKER-NOVA-301", "qty": 1, "unitPrice": 99.0 },
+          { "sku": "TSHIRT-ACME-001", "qty": 1, "unitPrice": 19.0 }
+        ],
+        "totals": { "subtotal": 118.0, "discount": 5.9, "tax": 8.5, "shipping": 0.0, "grandTotal": 120.6 },
+        "payments": [{ "type": "card", "last4": "1111" }]
+      }
+    ]
+  },
+  {
+    "id": "CUST_1010",
+    "firstName": "Harper",
+    "lastName": "Davis",
+    "email": "harper.davis@example.com",
+    "phone": "+1-404-555-0188",
+    "demographics": {
+      "ageRange": "25-34",
+      "gender": "non_binary",
+      "locale": "en-US",
+      "city": "Atlanta",
+      "state": "GA",
+      "country": "US"
+    },
+    "loyalty": {
+      "tier": "Platinum",
+      "pointsBalance": 19200,
+      "memberSince": "2018-12-02"
+    },
+    "preferences": {
+      "preferredChannels": ["email", "push", "sms"],
+      "preferredCategories": ["Accessories", "Apparel", "Home"],
+      "preferredStoreId": "STORE_NYC_001"
+    },
+    "purchaseHistory": [
+      {
+        "orderId": "ORD-ATL-90111",
+        "placedAt": "2025-11-25T19:25:00Z",
+        "channel": "web",
+        "fulfillment": { "method": "ship_to_home" },
+        "items": [
+          { "sku": "WATCH-HELIO-601", "qty": 1, "unitPrice": 129.0 },
+          { "sku": "HOME-AROMA-801", "qty": 1, "unitPrice": 28.0 }
+        ],
+        "totals": { "subtotal": 157.0, "discount": 23.55, "tax": 9.4, "shipping": 0.0, "grandTotal": 142.85 },
+        "payments": [{ "type": "card", "last4": "1111" }]
+      }
+    ]
+  }
+]

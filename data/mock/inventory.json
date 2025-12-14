@@ -1,0 +1,122 @@
+[
+  {
+    "sku": "TSHIRT-ACME-001",
+    "locations": [
+      { "locationId": "DC_ONLINE_01", "onHand": 340, "reserved": 12, "restockDate": "2025-12-20" },
+      { "locationId": "STORE_NYC_001", "onHand": 28, "reserved": 2, "restockDate": "2025-12-18" },
+      { "locationId": "STORE_SF_002", "onHand": 18, "reserved": 1, "restockDate": "2025-12-22" },
+      { "locationId": "STORE_ATX_003", "onHand": 22, "reserved": 0, "restockDate": "2025-12-19" }
+    ]
+  },
+  {
+    "sku": "TSHIRT-ACME-002",
+    "locations": [
+      { "locationId": "DC_ONLINE_01", "onHand": 280, "reserved": 9, "restockDate": "2025-12-20" },
+      { "locationId": "STORE_NYC_001", "onHand": 12, "reserved": 1, "restockDate": "2025-12-18" },
+      { "locationId": "STORE_SF_002", "onHand": 10, "reserved": 2, "restockDate": "2025-12-22" },
+      { "locationId": "STORE_ATX_003", "onHand": 8, "reserved": 0, "restockDate": "2025-12-19" }
+    ]
+  },
+  {
+    "sku": "HOODIE-ACME-101",
+    "locations": [
+      { "locationId": "DC_ONLINE_01", "onHand": 140, "reserved": 6, "restockDate": "2025-12-21" },
+      { "locationId": "STORE_NYC_001", "onHand": 6, "reserved": 1, "restockDate": "2025-12-29" },
+      { "locationId": "STORE_SF_002", "onHand": 4, "reserved": 0, "restockDate": "2025-12-29" },
+      { "locationId": "STORE_ATX_003", "onHand": 9, "reserved": 1, "restockDate": "2025-12-26" }
+    ]
+  },
+  {
+    "sku": "DENIM-ORBIT-201",
+    "locations": [
+      { "locationId": "DC_ONLINE_01", "onHand": 90, "reserved": 4, "restockDate": "2025-12-23" },
+      { "locationId": "STORE_NYC_001", "onHand": 3, "reserved": 0, "restockDate": "2026-01-03" },
+      { "locationId": "STORE_SF_002", "onHand": 2, "reserved": 0, "restockDate": "2026-01-03" },
+      { "locationId": "STORE_ATX_003", "onHand": 5, "reserved": 1, "restockDate": "2025-12-30" }
+    ]
+  },
+  {
+    "sku": "SNEAKER-NOVA-301",
+    "locations": [
+      { "locationId": "DC_ONLINE_01", "onHand": 120, "reserved": 7, "restockDate": "2025-12-24" },
+      { "locationId": "STORE_NYC_001", "onHand": 7, "reserved": 2, "restockDate": "2025-12-28" },
+      { "locationId": "STORE_SF_002", "onHand": 0, "reserved": 0, "restockDate": "2025-12-28" },
+      { "locationId": "STORE_ATX_003", "onHand": 4, "reserved": 0, "restockDate": "2025-12-27" }
+    ]
+  },
+  {
+    "sku": "BOOT-EMBER-401",
+    "locations": [
+      { "locationId": "DC_ONLINE_01", "onHand": 60, "reserved": 3, "restockDate": "2026-01-05" },
+      { "locationId": "STORE_NYC_001", "onHand": 2, "reserved": 0, "restockDate": "2026-01-05" },
+      { "locationId": "STORE_SF_002", "onHand": 1, "reserved": 0, "restockDate": "2026-01-05" },
+      { "locationId": "STORE_ATX_003", "onHand": 1, "reserved": 0, "restockDate": "2026-01-05" }
+    ]
+  },
+  {
+    "sku": "BAG-AURORA-501",
+    "locations": [
+      { "locationId": "DC_ONLINE_01", "onHand": 75, "reserved": 2, "restockDate": "2025-12-25" },
+      { "locationId": "STORE_NYC_001", "onHand": 5, "reserved": 0, "restockDate": "2025-12-31" },
+      { "locationId": "STORE_SF_002", "onHand": 3, "reserved": 0, "restockDate": "2025-12-31" },
+      { "locationId": "STORE_ATX_003", "onHand": 4, "reserved": 1, "restockDate": "2025-12-31" }
+    ]
+  },
+  {
+    "sku": "WATCH-HELIO-601",
+    "locations": [
+      { "locationId": "DC_ONLINE_01", "onHand": 48, "reserved": 1, "restockDate": "2026-01-07" },
+      { "locationId": "STORE_NYC_001", "onHand": 2, "reserved": 0, "restockDate": "2026-01-07" },
+      { "locationId": "STORE_SF_002", "onHand": 1, "reserved": 0, "restockDate": "2026-01-07" },
+      { "locationId": "STORE_ATX_003", "onHand": 2, "reserved": 0, "restockDate": "2026-01-07" }
+    ]
+  },
+  {
+    "sku": "SKIN-GLOW-701",
+    "locations": [
+      { "locationId": "DC_ONLINE_01", "onHand": 210, "reserved": 8, "restockDate": "2025-12-18" },
+      { "locationId": "STORE_NYC_001", "onHand": 18, "reserved": 1, "restockDate": "2025-12-18" },
+      { "locationId": "STORE_SF_002", "onHand": 14, "reserved": 0, "restockDate": "2025-12-18" },
+      { "locationId": "STORE_ATX_003", "onHand": 12, "reserved": 0, "restockDate": "2025-12-18" }
+    ]
+  },
+  {
+    "sku": "HOME-AROMA-801",
+    "locations": [
+      { "locationId": "DC_ONLINE_01", "onHand": 160, "reserved": 10, "restockDate": "2025-12-21" },
+      { "locationId": "STORE_NYC_001", "onHand": 20, "reserved": 2, "restockDate": "2025-12-21" },
+      { "locationId": "STORE_SF_002", "onHand": 16, "reserved": 1, "restockDate": "2025-12-21" },
+      { "locationId": "STORE_ATX_003", "onHand": 9, "reserved": 0, "restockDate": "2025-12-21" }
+    ]
+  },
+  {
+    "sku": "HOME-MUG-802",
+    "locations": [
+      { "locationId": "DC_ONLINE_01", "onHand": 130, "reserved": 5, "restockDate": "2025-12-22" },
+      { "locationId": "STORE_NYC_001", "onHand": 14, "reserved": 0, "restockDate": "2025-12-22" },
+      { "locationId": "STORE_SF_002", "onHand": 8, "reserved": 0, "restockDate": "2025-12-22" },
+      { "locationId": "STORE_ATX_003", "onHand": 6, "reserved": 1, "restockDate": "2025-12-22" }
+    ]
+  },
+  {
+    "sku": "ACCESS-CABLE-901",
+    "locations": [
+      { "locationId": "DC_ONLINE_01", "onHand": 420, "reserved": 20, "restockDate": "2025-12-17" },
+      { "locationId": "STORE_NYC_001", "onHand": 35, "reserved": 1, "restockDate": "2025-12-17" },
+      { "locationId": "STORE_SF_002", "onHand": 22, "reserved": 1, "restockDate": "2025-12-17" },
+      { "locationId": "STORE_ATX_003", "onHand": 18, "reserved": 0, "restockDate": "2025-12-17" }
+    ]
+  },
+  {
+    "sku": "GIFT-CARD-25",
+    "locations": [
+      { "locationId": "DC_ONLINE_01", "onHand": 9999, "reserved": 0, "restockDate": null }
+    ]
+  },
+  {
+    "sku": "GIFT-CARD-100",
+    "locations": [
+      { "locationId": "DC_ONLINE_01", "onHand": 9999, "reserved": 0, "restockDate": null }
+    ]
+  }
+]
